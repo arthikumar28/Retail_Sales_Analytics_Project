@@ -4,41 +4,42 @@ An end-to-end **Retail Sales Analytics project** using **Excel, SQL, Python, and
 
 ## 🛠️ Tools & Technologies
 
-- Excel (Data Cleaning, XLOOKUP, Pivot Tables, Derived Metrics)
-- MySQL (Relational Schema, Multi-Table Joins, Aggregations, Segmentation)
-- Python (Pandas, NumPy, Matplotlib, Seaborn, K-Means Clustering)
-- Power BI (Star Schema Data Modeling, DAX Measures, Interactive Dashboards)
-- Jupyter Notebook
+- **Excel:** Data Cleaning, XLOOKUP, Pivot Tables, Derived Metrics
+- **MySQL:** Relational Schema, Multi-Table Joins, Aggregations, Customer Segmentation
+- **Python:** Pandas, NumPy, Matplotlib, Seaborn, K-Means Clustering
+- **Power BI:** Star Schema Data Modeling, DAX Measures, Interactive Dashboards
 
 ## 🔍 Key Analysis
 
-- Sales & Revenue Analysis (Net Revenue: $7.69M across 2K orders)
-- Customer Purchase Analysis & RFM Segmentation (`At-Risk`, `Loyal`, `Regular Customer`)
-- Product & Category Performance (Mountain Bikes leading at ~$2.7M)
-- Store & Staff Performance (Baldwin Bikes leading at $5.22M)
-- Inventory & Low Stock Alert Analysis (1,262 units flagged below threshold)
-- Interactive Multi-Page Power BI Dashboard
+- **Sales & Revenue Analysis:** $7.69M net revenue across 2K orders and 1K active customers
+- **Customer Segmentation (RFM & K-Means):** Classified customers into `At-Risk`, `Loyal`, and `Regular Customer` segments
+- **Product & Category Performance:** Mountain Bikes led category revenue at ~$2.7M
+- **Store & Staff Performance:** Baldwin Bikes led store revenue at $5.22M; Marcelene Boyer led staff sales at $2.94M
+- **Inventory & Low Stock Alerts:** Flagged 1,262 units below the stock threshold across 3 stores
 
 ## 📈 Power BI Dashboard Preview
 
 ### Home Overview
-![Bike Store Dashboard Home](HomePage.png)
+![Bike Store Dashboard Home](06_Presentation_Images/HomePage.png)
 
 ### Sales Overview
-![Sales Overview Dashboard](Sales_Overview.png)
+![Sales Overview Dashboard](06_Presentation_Images/Sales_Overview.png)
 
 ### Store & Inventory Analysis
-![Store Analysis Dashboard](Store_Overview.png)
+![Store Analysis Dashboard](06_Presentation_Images/Store_Overview.png)
 
 ### Customer Segmentation Analysis
-![Customer Analysis Dashboard](Customer_Overview.png)
+![Customer Analysis Dashboard](06_Presentation_Images/Customer_Overview.png)
 
-## 📁 Project Files
+## 📁 Repository Structure
+- `01_Raw_Dataset/` – Source relational CSV files (`customers`, `orders`, `order_items`, `products`, `categories`, `brands`, `stores`, `staffs`, `stocks`)
+- `02_Excel_Cleaning/` – Cleaned Excel workbooks and preprocessing sheets
+- `03_SQL_Queries/` – MySQL schema creation, analytical queries (`Retail_Sales_Queries.sql`), and ER diagram
+- `04_Python_EDA_RFM/` – Exploratory data analysis and K-Means RFM clustering notebook (`Retail_Sales_EDA_and_RFM.ipynb`)
+- `05_PowerBI_Dashboard/` – Interactive 4-page Power BI report (`Retail_Sales_Dashboard.pbix`)
+- `06_Presentation_Images/` – Executive summary presentation (`.pptx`) and dashboard screenshots
 
-- `Excel/` – Cleaned Excel workbooks and preprocessing templates
-- `raw data set/` – Source relational CSV files (`customers`, `orders`, `order_items`, `products`, `categories`, `brands`, `stores`, `staffs`, `stocks`)
-- `Retail_Sales_Queries.sql` – SQL database schema creation and analytical queries
-- `Retail_Sales_EDA_and_RFM.ipynb` – Python exploratory data analysis and K-Means RFM customer segmentation
-- `Retail_Sales_Dashboard.pbix` – Interactive 4-page Power BI dashboard
-- `Retail_Sales_Analytics_Project.pptx` – Executive summary presentation deck
-- `er diagram.jpg` – Database Entity-Relationship (ER) diagram
+
+
+
+- `06_Presentation_Images/` – Executive summary presentation (`.pptx`) and dashboard screenshots

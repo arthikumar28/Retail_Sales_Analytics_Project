@@ -38,8 +38,3 @@ An end-to-end **Retail Sales Analytics project** using **Excel, SQL, Python, and
 - `04_Python_EDA_RFM/` – Exploratory data analysis and K-Means RFM clustering notebook (`Retail_Sales_EDA_and_RFM.ipynb`)
 - `05_PowerBI_Dashboard/` – Interactive 4-page Power BI report (`Retail_Sales_Dashboard.pbix`)
 - `06_Presentation_Images/` – Executive summary presentation (`.pptx`) and dashboard screenshots
-
-
-
-
-- `06_Presentation_Images/` – Executive summary presentation (`.pptx`) and dashboard screenshots
